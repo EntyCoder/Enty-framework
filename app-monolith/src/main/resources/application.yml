@@ -1,7 +1,7 @@
 server:
   port: 8090
 
-# app.mode 是双模式唯一开关：mono=单体（不启用 Feign、自动关闭 Nacos 发现/注册）；micro=微服务
+# app.mode 是双模式唯一开关：mono=单体（不启用 Feign、自动关闭 Nacos 发现/注册；单体鉴权 MonolithAuthFilter 自动生效）
 app:
   mode: mono
 

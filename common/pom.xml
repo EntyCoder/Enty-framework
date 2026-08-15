@@ -12,12 +12,26 @@
 
     <artifactId>common</artifactId>
     <name>common</name>
-    <description>通用模块：统一返回体、全局异常、工具</description>
+    <description>通用模块：统一返回体、全局异常、鉴权基础设施、双模式开关</description>
 
     <dependencies>
+        <!-- optional：本模块不强制传递 servlet web，避免泄漏给 gateway（WebFlux）等非 servlet 应用 -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web</artifactId>
+            <optional>true</optional>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-aop</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.alibaba</groupId>
+            <artifactId>transmittable-thread-local</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.jsonwebtoken</groupId>
+            <artifactId>jjwt</artifactId>
         </dependency>
         <dependency>
             <groupId>org.projectlombok</groupId>
