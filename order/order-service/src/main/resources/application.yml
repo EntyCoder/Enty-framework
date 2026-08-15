@@ -1,0 +1,14 @@
+server:
+  port: 8082
+
+# micro=微服务模式（注册 Nacos、Feign 调用）；mono=被单体聚合时禁用
+app:
+  mode: micro
+
+spring:
+  application:
+    name: order-service
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 127.0.0.1:8848
