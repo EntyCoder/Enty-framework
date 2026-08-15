@@ -29,6 +29,7 @@ application-dev.yml
 *.key
 *.pem
 
+
 # ===== 其他 =====
 *.tmp
 *.swp
